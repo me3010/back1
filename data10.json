@@ -1,0 +1,12 @@
+[
+  { "fname": "menna", "lname": "ahmed", "age": 22, "city": "cairo", "id": 1 },
+  { "fname": "sara", "lname": "ali", "age": 20, "city": "giza", "id": 2 },
+  { "fname": "omar", "lname": "mohamed", "age": 25, "city": "alex", "id": 3 },
+  { "fname": "laila", "lname": "hassan", "age": 23, "city": "cairo", "id": 4 },
+  { "fname": "youssef", "lname": "khaled", "age": 28, "city": "giza", "id": 5 },
+  { "fname": "dina", "lname": "maged", "age": 21, "city": "alex", "id": 6 },
+  { "fname": "ahmed", "lname": "samir", "age": 24, "city": "cairo", "id": 7 },
+  { "fname": "fatma", "lname": "ibrahim", "age": 26, "city": "giza", "id": 8 },
+  { "fname": "mohamed", "lname": "sami", "age": 27, "city": "alex", "id": 9 },
+  { "fname": "nada", "lname": "yassin", "age": 22, "city": "cairo", "id": 10 }
+]
